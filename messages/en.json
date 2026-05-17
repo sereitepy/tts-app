@@ -1,0 +1,69 @@
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "billing": "Billing",
+    "logout": "Logout",
+    "toggleTheme": "Toggle theme"
+  },
+  "login": {
+    "title": "Welcome back",
+    "subtitle": "Sign in to your account",
+    "email": "Email address",
+    "password": "Password",
+    "submit": "Sign in",
+    "noAccount": "Don't have an account?",
+    "register": "Create one",
+    "error": "Invalid email or password"
+  },
+  "register": {
+    "title": "Create account",
+    "subtitle": "Start converting text to speech",
+    "email": "Email address",
+    "password": "Password",
+    "confirm": "Confirm password",
+    "submit": "Create account",
+    "hasAccount": "Already have an account?",
+    "login": "Sign in",
+    "error": "Could not create account",
+    "mismatch": "Passwords do not match"
+  },
+  "dashboard": {
+    "title": "Text to Speech",
+    "textLabel": "Your text",
+    "textPlaceholder": "Enter the text you want to convert...",
+    "voiceLabel": "Select voice",
+    "submit": "Generate Speech",
+    "generating": "Generating...",
+    "jobsTitle": "Your Jobs",
+    "tableId": "ID",
+    "tableText": "Text",
+    "tableStatus": "Status",
+    "tableVoice": "Voice",
+    "tableAudio": "Audio",
+    "tableDate": "Date",
+    "noJobs": "No jobs yet. Submit text above to get started.",
+    "statusInProgress": "In Progress",
+    "statusSuccess": "Success",
+    "statusFail": "Failed",
+    "playAudio": "Play",
+    "noAudio": "—"
+  },
+  "billing": {
+    "title": "Billing",
+    "subtitle": "Manage your usage and payments",
+    "usageSummary": "Usage Summary",
+    "totalMinutes": "Total Minutes",
+    "totalCost": "Total Cost",
+    "ratePerMinute": "Rate per Minute",
+    "outstandingBalance": "Outstanding Balance",
+    "payNow": "Pay Now",
+    "paying": "Processing...",
+    "paySuccess": "Payment successful!",
+    "payError": "Payment failed. Please try again.",
+    "history": "Payment History",
+    "noHistory": "No payment history yet.",
+    "cardNumber": "Card Number",
+    "saveCard": "Save Card",
+    "balanceZero": "No outstanding balance"
+  }
+}
